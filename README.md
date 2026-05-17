@@ -14,7 +14,7 @@ You want an AI coding agent to expose your FastAPI app as MCP tools. But every a
 
 This pack gives your AI agent the rules, checks, and recovery steps to do it safely.
 
-This is an independent AI context resource pack for tadata-org/fastapi_mcp.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
+This is an independent AI context resource pack for tadata-org/fastapi_mcp: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 > This is an independent capability pack. It is not affiliated with or endorsed by tadata-org/fastapi_mcp unless explicitly stated.
 
