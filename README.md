@@ -1,4 +1,4 @@
-# fastapi-mcp Doramagic Pack
+# Fastapi MCP AI Context Pack for Claude Code, Codex, Cursor, and Aider
 
 Pack version: `v1.0.0` · Last updated: `2026-05-14`
 
@@ -14,7 +14,7 @@ You want an AI coding agent to expose your FastAPI app as MCP tools. But every a
 
 This pack gives your AI agent the rules, checks, and recovery steps to do it safely.
 
-This is an independent capability pack for tadata-org/fastapi_mcp: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into an AI coding agent.
+This is an independent AI context resource pack for tadata-org/fastapi_mcp.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 > This is an independent capability pack. It is not affiliated with or endorsed by tadata-org/fastapi_mcp unless explicitly stated.
 
@@ -29,7 +29,8 @@ Quick links:
 
 ## When This Helps
 
-Use this pack when you want an AI agent to package fastapi-mcp as a safe API-to-tool workflow with endpoint exposure boundaries, auth checks, and recovery rules for unsafe tool surfaces without pretending the upstream tool is already installed, verified, or officially endorsed.
+Use this pack when you want an AI coding agent to understand the upstream project context, setup boundaries, common pitfalls, and verification steps before it edits files, installs dependencies, or claims the tool is ready.
+
 
 ## What You Get
 
