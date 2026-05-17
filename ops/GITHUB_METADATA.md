@@ -2,24 +2,24 @@
 
 ## About
 
-Description: FastAPI MCP Exposure Pack for AI coding agents: ready-to-use AGENTS.md, CLAUDE.md, evals, and pitfall recovery for tadata-org/fastapi_mcp.
+Description: Fastapi MCP AI context pack for Claude Code, Codex, Cursor, and Aider: AGENTS.md, CLAUDE.md, prompts, evals, pitfalls, and verification notes for tadata-org/fastapi_mcp.
 
-Homepage: https://doramagic.ai/projects/fastapi-mcp/
+Homepage: https://doramagic.ai/zh/projects/fastapi-mcp/
 
 Topics:
 
+- fastapi-mcp
+- ai-context-pack
 - ai-coding-agent
-- anthropic-claude
-- api-exposure
+- agents-md
+- claude-code
+- codex
+- cursor
+- ai
 - authentication
 - authorization
-- claude-code
+- claude
 - fastapi
-- fastapi-mcp
-- llm-tools
-- mcp
-- mcp-server
-- python
 
 ## Interaction Settings
 
@@ -36,7 +36,7 @@ Social preview: upload-ready asset available at `assets/social-preview.svg`; rec
 ## Metadata Rationale
 
 - Name keeps the `doramagic-{project-slug}-pack` pattern.
-- Description includes the upstream keyword, capability-pack type, concrete user outcome, and host/use artifact keywords.
-- Topics span: upstream domain (fastapi, mcp, python), agent host (claude-code, anthropic-claude), use case (api-exposure, tool-exposure, authentication, authorization), and Doramagic brand (ai-coding-agent, llm-tools).
+- Description is unique per repository and frames the asset as a project-specific AI context pack, not a generic Doramagic backlink.
+- Topics combine upstream/project discovery terms with AI coding agent host terms.
+- Homepage points to the best currently available Doramagic project page for structured manual and SEO/GEO continuity.
 - Issue templates collect bug reports, usage questions, and pitfall reports as early traffic-quality signals.
-- Badges and low-pressure CTA improve first-impression trust and feedback conversion without turning the README into a landing page.
